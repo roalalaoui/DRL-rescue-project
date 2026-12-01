@@ -1,0 +1,5 @@
+Evaluation (agent→env),Training seeds,Success rate,Cumulative reward,Avg steps / episode,Collisions / episode
+DQN→dynamic,1,57.0% ± nan,2.95 ± nan,315 ± nan,59.0 ± nan
+DQN→static,1,100.0% ± nan,8.47 ± nan,175 ± nan,22.0 ± nan
+PPO→dynamic,3,5.3% ± 1.2,-1.48 ± 0.23,957 ± 7,57.2 ± 7.7
+PPO→static,3,0.7% ± 1.2,-1.49 ± 0.25,938 ± 34,53.4 ± 11.6

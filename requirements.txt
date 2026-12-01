@@ -1,0 +1,7 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+torch>=2.0
+gymnasium>=0.29     # optional: the provided environment has a built-in fallback
+imageio>=2.30       # only for visualize.py --gif
+tabulate>=0.9       # pandas .to_markdown()
